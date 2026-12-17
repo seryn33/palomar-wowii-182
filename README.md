@@ -1,4 +1,4 @@
-# WOWII 182 — Peripheral degrees in the square and diameter in the original graph
+# WOWII 182: Peripheral degrees in the square and diameter in the original graph
 
 Let $G$ be a finite connected simple graph on at least two vertices. Write $L_s(G)$ for the
 maximum number of leaves of a spanning tree and $b(G)$ for the largest order of an induced
